@@ -37,23 +37,6 @@ I study **Artificial Intelligence at Taibah University** in Madinah, Saudi Arabi
 
 ---
 
-## Projects
-
-I worked on these projects with classmates at Taibah University.
-
-- **[Toxic Comment Classification](https://github.com/mawaddah-ai/toxic-comment-classification)** — Keeping stopwords improved our classifier’s exact-match accuracy from **86.47% to 87.30%** across six labels. We also tested ALLaM-7B in a separate experiment.
-- **[Electrical Grid Stability Prediction](https://github.com/mawaddah-ai/grid-stability-prediction)** — We compared three neural networks on simulated grid data. FT-Transformer detected **1,249 of 1,276** unstable cases and reached **95.65%** test accuracy.
-- **[Image Processing Toolkit](https://github.com/mawaddah-ai/image-processing-toolkit)** — I used our Gradio app to compare filters on noisy shapes and measure how closely the restored images matched the originals.
-
----
-
-## Goals
-
-- Build Arabic text classifiers and measure how their errors vary across Saudi dialects.
-- Create interactive tools that let people test models with their own text and images.
-
----
-
 ## Connect
 
 [Find me on LinkedIn](https://www.linkedin.com/in/mawaddah-almuwallad-aa7236338/)
