@@ -4,39 +4,55 @@
 
 Machine Learning | NLP | Computer Vision
 
-I study **Artificial Intelligence at Taibah University** in Madinah, Saudi Arabia. I like testing how small choices change what a model can recognize. For example, does keeping common words like “the” and “is” help a model detect toxic comments?
+I’m a final-year **Artificial Intelligence student at Taibah University**. My work in natural language processing includes evaluating **ALLaM-7B** for text classification. I’m especially interested in how language models interpret everyday Arabic across **Saudi dialects**.
 
 ---
 
 ## About Me
 
-- I’m in the final year of my **BSc in Artificial Intelligence** and expect to graduate in June 2027.
-- I’m especially interested in **Arabic NLP** and how language models handle Saudi dialects.
-- I work in **Arabic** and **English**.
+- **Education** · BSc in Artificial Intelligence, expected June 2027
+- **Location** · Madinah, Saudi Arabia
+- **Research interests** · Arabic NLP and the detection of AI-generated text across languages
+- **Languages** · Arabic and English
+
+---
+
+## Featured Projects
+
+- [Toxic Comment Classification](https://github.com/mawaddah-ai/toxic-comment-classification) — Detecting multiple forms of abuse in a single comment
+- [Electrical Grid Stability Prediction](https://github.com/mawaddah-ai/grid-stability-prediction) — Comparing three neural networks on simulated grid data
+- [Image Processing Toolkit](https://github.com/mawaddah-ai/image-processing-toolkit) — Restoring noisy images and classifying shapes in a Gradio app
 
 ---
 
 ## Technical Skills
 
-### Programming & Data
+### Programming & Data Analysis
 
-- Python for data analysis and C with MPI for parallel computing
-- Data cleaning, feature engineering and visualization with pandas, NumPy, Matplotlib and Seaborn
+- Python, NumPy, and pandas for data preparation and analysis
+- Data visualization with Matplotlib and Seaborn
+- Parallel programming in C with MPI
 
 ### Machine Learning & Deep Learning
 
-- Model training with scikit-learn, TensorFlow, Keras and PyTorch
-- Logistic regression, support vector machines and neural networks for tabular data
-- Model evaluation using precision, recall, F1 scores and confusion matrices
+- Supervised and unsupervised learning with scikit-learn
+- Neural networks and transformers with TensorFlow, Keras, and PyTorch
+- Feature engineering, model evaluation, and error analysis
 
-### Natural Language Processing & Computer Vision
+### Natural Language Processing
 
-- Text preprocessing with spaCy, TF-IDF, multi-label classification and prompting ALLaM
-- Image restoration, segmentation and shape analysis with OpenCV
-- Interactive demos with Gradio
+- Text preprocessing with spaCy and multi-label text classification
+- Information retrieval with TF-IDF and cosine similarity
+- Prompt design and evaluation with ALLaM-7B
+
+### Computer Vision
+
+- Image restoration and segmentation with OpenCV
+- Geometric feature extraction and shape classification
+- Interactive image analysis with Gradio
 
 ---
 
 ## Connect
 
-[Find me on LinkedIn](https://www.linkedin.com/in/mawaddah-almuwallad-aa7236338/)
+[LinkedIn · Mawaddah Almuwallad](https://www.linkedin.com/in/mawaddah-almuwallad-aa7236338/)
